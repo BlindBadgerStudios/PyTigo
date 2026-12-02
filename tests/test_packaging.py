@@ -5,7 +5,7 @@ from pytigo import __version__
 
 
 def test_version_exported():
-    assert __version__ == "0.4.5"
+    assert __version__ == "0.4.6"
 
 
 def test_version_matches_pyproject():

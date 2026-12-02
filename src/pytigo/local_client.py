@@ -89,7 +89,7 @@ class TigoCCAClient:
     ) -> None:
         self.host = host.rstrip("/")
         self.username = username
-        self.password = password
+        self._password = password
         self.timeout = timeout
         self.timezone_name = (
             timezone_name.strip()
@@ -115,6 +115,13 @@ class TigoCCAClient:
         self._object_id_to_label: dict[int, str] = {}  # synthetic object_id → label
         self._config_nodes: list[dict[str, Any]] = []
         self._last_device_date: date | None = None
+
+    def __repr__(self) -> str:
+        authenticated = self._system_id is not None
+        return (
+            f"{type(self).__name__}(host={self.host!r}, username={self.username!r}, "
+            f"password='***', authenticated={authenticated})"
+        )
 
     # ------------------------------------------------------------------
     # Internal helpers
