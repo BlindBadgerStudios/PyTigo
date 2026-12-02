@@ -10,13 +10,15 @@ T = TypeVar("T")
 
 @dataclass
 class TigoAuth:
+    # Token values and the raw payload (which repeats them) are excluded from repr()
+    # so that logging or printing an auth object never leaks live credentials.
     user_id: int
-    auth_token: str
+    auth_token: str = field(repr=False)
     expires: datetime | None
     user_type: str | None
-    refresh_token: str | None = None
+    refresh_token: str | None = field(default=None, repr=False)
     user_agreement: bool | None = None
-    raw: dict[str, Any] = field(default_factory=dict)
+    raw: dict[str, Any] = field(default_factory=dict, repr=False)
 
 
 @dataclass

@@ -61,10 +61,14 @@ class TigoClient:
     ) -> None:
         self.username = username
         self.strict_params = strict_params
-        self.password = password
+        self._password = password
         self.timeout = timeout
         self.session = session or Session()
         self.auth: TigoAuth | None = None
+
+    def __repr__(self) -> str:
+        authenticated = self.auth is not None
+        return f"{type(self).__name__}(username={self.username!r}, password='***', authenticated={authenticated})"
 
     def _check_param(self, param: str) -> None:
         if param in CLOUD_AGGREGATE_PARAMS:
@@ -95,7 +99,7 @@ class TigoClient:
         logger.debug("GET /users/login user=%s", self.username)
         response = self.session.get(
             f"{self.api_root}/users/login",
-            auth=(self.username, self.password),
+            auth=(self.username, self._password),
             timeout=self.timeout,
         )
         response.raise_for_status()

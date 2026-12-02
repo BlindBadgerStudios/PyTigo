@@ -2,6 +2,18 @@
 
 All notable changes to PyTigo are documented here. Versions follow the git tags (`vX.Y.Z`).
 
+## 0.4.6 (2026-12-02)
+
+### Security
+- Credentials no longer leak through `repr()` (parity with PySolark). `TigoClient` and
+  `TigoCCAClient` have a redacting `__repr__` (`password='***'`, plus an `authenticated` flag)
+  and store the password privately; the public `client.password` attribute is gone.
+- `TigoAuth` no longer shows `auth_token`, `refresh_token` or `raw` in `repr()`. The fields
+  are still readable as attributes.
+
+### Added
+- Tests covering credential redaction for the cloud and local clients and `TigoAuth`.
+
 ## 0.4.5 (2026-10-13)
 
 ### Fixed
