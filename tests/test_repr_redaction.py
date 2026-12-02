@@ -13,7 +13,9 @@ LOCAL_PASSWORD = "test-pass"
 
 
 def test_cloud_client_and_auth_repr_redact_secrets():
-    client = TigoClient(username=TEST_USERNAME, password=TEST_PASSWORD, session=FakeApiSession())
+    client = TigoClient(
+        username=TEST_USERNAME, password=TEST_PASSWORD, session=FakeApiSession()
+    )
     before = repr(client)
     assert TEST_PASSWORD not in before
     assert "password='***'" in before
