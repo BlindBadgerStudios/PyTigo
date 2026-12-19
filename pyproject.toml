@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pytigo"
 version = "0.4.7"
-description = "Python client for the documented Tigo REST API v3 (abandoned; author migrated to local TigoTell telemetry)"
+description = "Python client for the documented Tigo REST API v3 (abandoned; author moved to TigoTell and local monitoring)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

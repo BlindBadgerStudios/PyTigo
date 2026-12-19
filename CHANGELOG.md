@@ -5,7 +5,7 @@ All notable changes to PyTigo are documented here. Versions follow the git tags 
 ## 0.4.7 (2026-12-18)
 
 Final release. The project has been abandoned: it should still work, but development has stopped because
-the primary author no longer uses it, having migrated to local TigoTell telemetry.
+the primary author no longer uses it, having moved to TigoTell and local monitoring.
 
 ### Changed
 - README now carries the abandonment notice.
