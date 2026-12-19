@@ -2,6 +2,16 @@
 
 All notable changes to PyTigo are documented here. Versions follow the git tags (`vX.Y.Z`).
 
+## 0.4.7 (2026-12-18)
+
+Final release. The project has been abandoned: it should still work, but development has stopped because
+the primary author no longer uses it, having migrated to local TigoTell telemetry.
+
+### Changed
+- README now carries the abandonment notice.
+- PyPI classifier changed from `Development Status :: 3 - Alpha` to `Development Status :: 7 - Inactive`.
+- Package description notes that the project is abandoned.
+
 ## 0.4.6 (2026-12-02)
 
 ### Security

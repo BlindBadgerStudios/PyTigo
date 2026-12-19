@@ -1,5 +1,8 @@
 # pytigo
 
+> [!WARNING]
+> **This project has been abandoned.** It should still work, but development has stopped because the primary author no longer uses it, having migrated to local TigoTell telemetry.
+
 pytigo is a Python client for Tigo solar monitoring systems, focused on near-real-time monitoring for time-series systems like Prometheus.
 
 Two backends are provided, both satisfying `TigoClientProtocol`:
