@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pytigo"
-version = "0.4.6"
-description = "Python client for the documented Tigo REST API v3"
+version = "0.4.7"
+description = "Python client for the documented Tigo REST API v3 (abandoned; author moved to TigoTell and local monitoring)"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -14,7 +14,7 @@ authors = [
 ]
 keywords = ["tigo", "solar", "energy", "monitoring", "photovoltaic", "pv", "api"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 7 - Inactive",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
